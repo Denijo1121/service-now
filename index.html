@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ServiceNow Intelligent Support</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="background-globes">
+        <div class="globe globe-1"></div>
+        <div class="globe globe-2"></div>
+    </div>
+
+    <header class="top-nav">
+        <div class="logo">ServiceNow<span class="highlight">.</span></div>
+        <div class="user-profile">
+            <div class="notifications">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M12.02 2.90991C8.70997 2.90991 6.01997 5.59991 6.01997 8.90991V11.7999C6.01997 12.4099 5.75997 13.3399 5.44997 13.8599L4.29997 15.7699C3.58997 16.9599 4.07997 18.2599 5.37997 18.2599H18.65C19.96 18.2599 20.45 16.9599 19.74 15.7699L18.59 13.8599C18.28 13.3399 18.02 12.4099 18.02 11.7999V8.90991C18.02 5.60991 15.32 2.90991 12.02 2.90991Z"
+                        stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" />
+                    <path
+                        d="M13.87 3.20002C13.56 3.11002 13.24 3.04002 12.91 3.01002C11.95 2.93002 11.03 3.09002 10.2 3.38002C10.51 2.37002 11.45 1.63002 12.55 1.63002C13.84 1.63002 14.89 2.68002 14.89 3.97002C14.89 4.04002 14.89 4.10002 14.88 4.17002C14.6 3.76002 14.26 3.44002 13.87 3.20002Z"
+                        stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <path
+                        d="M15.02 19.0601C15.02 20.7101 13.67 22.0601 12.02 22.0601C11.16 22.0601 10.37 21.6901 9.83997 21.1001C9.46997 20.6901 9.20997 20.1501 9.09997 19.5501C9.05997 19.3301 9.02997 19.2001 9.01997 19.0601"
+                        stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </div>
+            <div class="avatar">DA</div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero" id="hero-section">
+            <h1>How can we help you today?</h1>
+            <p class="subtitle">Select a category to get started with our intelligent assistant.</p>
+
+            <div class="search-bar">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M11.5 21C16.7467 21 21 16.7467 21 11.5C21 6.25329 16.7467 2 11.5 2C6.25329 2 2 6.25329 2 11.5C2 16.7467 6.25329 21 11.5 21Z"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M22 22L20 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+                <input type="text" placeholder="Search for knowledge base, catalog, or existing tickets...">
+            </div>
+        </section>
+
+        <!-- Category Grid -->
+        <section class="category-grid" id="category-section">
+            <div class="card" onclick="selectCategory('IT')">
+                <div class="icon-box it-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 22H15C20 22 22 20 22 15V9C22 4 20 2 15 2H9C4 2 2 4 2 9V15C2 20 4 22 9 22Z"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M2 13H22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M7 17H11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <h2>IT Support</h2>
+                <p>Hardware, Software, Access, Network</p>
+            </div>
+
+            <div class="card" onclick="selectCategory('HR')">
+                <div class="icon-box hr-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M12.12 12.78C12.05 12.77 11.96 12.77 11.88 12.78C10.12 12.72 8.71997 11.28 8.71997 9.50998C8.71997 7.69998 10.18 6.22998 12 6.22998C13.81 6.22998 15.28 7.69998 15.28 9.50998C15.27 11.28 13.88 12.72 12.12 12.78Z"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <path
+                            d="M18.74 19.3801C16.96 21.0101 14.6 22.0001 12 22.0001C9.40001 22.0001 7.04001 21.0101 5.26001 19.3801C5.36001 18.4401 5.96001 17.5201 7.03001 16.8001C9.77001 14.9801 14.25 14.9801 16.97 16.8001C18.04 17.5201 18.64 18.4401 18.74 19.3801Z"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <path
+                            d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <h2>Human Resources</h2>
+                <p>Onboarding, Benefits, Payroll</p>
+            </div>
+
+            <div class="card" onclick="selectCategory('Finance')">
+                <div class="icon-box finance-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M2 13.06C2.26 18.09 6.45 22.01 11.53 21.99C16.84 21.97 21.14 17.48 20.82 12.18C20.61 8.78 18.47 5.8 15.56 4.19"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <path
+                            d="M16.47 18.19C15.22 19.24 13.62 19.86 11.91 19.86C7.54001 19.86 4.00001 16.32 4.00001 11.95C4.00001 9.92 4.76001 8.08 6.00001 6.69"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M8.88 5.61C10.66 2.5 14.63 1.45 17.75 3.23C20.87 5.01 21.92 8.98 20.14 12.09"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M15.4299 12.51H14.1599V11.24H12.8999V12.51H11.6199" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M12.8899 9.34001V12.51" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <h2>Finance</h2>
+                <p>Invoices, Expenses, Procurement</p>
+            </div>
+            <div class="card" onclick="selectCategory('Facilities')">
+                <div class="icon-box facilities-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M21 17H3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M20 10V17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M4 10V17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M4 10L12 4L20 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <h2>Facilities</h2>
+                <p>Maintenance, Desk Moves, Access Cards</p>
+            </div>
+        </section>
+
+        <!-- Chat Interface (Hidden by default) -->
+        <section class="chat-interface hidden" id="chat-section">
+            <div class="chat-header">
+                <button class="back-btn" onclick="resetView()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M15 19.92L8.48 13.4C7.71 12.63 7.71 11.37 8.48 10.6L15 4.08" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    Back to Categories
+                </button>
+                <h2 id="chat-category-title">IT Support</h2>
+            </div>
+
+            <div class="chat-container">
+                <div class="chat-history" id="chat-history">
+                    <!-- Chat messages will be injected here -->
+                    <div class="message bot-message">
+                        <div class="message-content">
+                            Hello! I'm here to help with your IT request. What do you need assistance with today?
+                        </div>
+                        <div class="timestamp">Just now</div>
+                    </div>
+                </div>
+
+                <div class="chat-options" id="chat-options">
+                    <!-- Dynamic Options -->
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <input type="text" id="user-input"
+                    placeholder="Type your request here (e.g., 'IP address', 'outlook issue')..."
+                    onkeypress="handleKeyPress(event)">
+                <button class="send-btn" onclick="handleSend()">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <footer class="bottom-actions">
+            <p>Can't find what you need? <a href="#" class="default-request-link">Create a Default Request</a></p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
